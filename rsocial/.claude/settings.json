@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "creator": {
+      "path": "../skills/creator.md",
+      "description": "AI-powered social media content creation"
+    },
+    "front": {
+      "path": "../skills/front.md",
+      "description": "Frontend UI component generation for RSocial"
+    }
+  }
+}
